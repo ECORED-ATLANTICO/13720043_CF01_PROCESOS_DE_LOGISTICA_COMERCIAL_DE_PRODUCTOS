@@ -319,7 +319,7 @@
           .row.justify-content-start.align-items-center.bg-fondo-15.p-3.p-md-4.position-relative.h-100
             .col-lg-7.col-md-7.col-sm-8.col-12.z-2
               h4.mb-2 Video sugerido. Despacho de mercancía
-              p.mb-3 A continuación, lo invitamos a consultar el siguiente video para fortalecer los conocimientos relacionados en fundamentos de la preparación de pedidos.
+              p.mb-3 A continuación, lo invitamos a consultar el siguiente video para fortalecer los conocimientos relacionados con los fundamentos de la preparación de pedidos.
 
               a.boton.color-acento-botones(:href="'https://www.youtube.com/watch?v=79pYC1EWsJE'" target="_blank")
                 span Ir al recurso

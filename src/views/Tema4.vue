@@ -156,7 +156,7 @@
         .col-lg-auto.order-1
           img.d-none.d-lg-flex(src="@/assets/curso/tema4/img08.svg", style="max-width: 150px").mx-auto
         .col-lg.order-2
-          p.mb-0 Las organizaciones deben aplicar los requisitos correspondientes a cada tipo de producto, especialmente los relacionados con etiquetado, trazabilidad, seguridad y condiciones de conservación. En Colombia, determinadas mercancías, como alimentos, medicamentos y sustancias peligrosas, están sujetas a regulaciones específicas y controles de las autoridades competentes.
+          p.mb-0 Las organizaciones deben aplicar los requisitos correspondientes a cada tipo de producto, especialmente los relacionados con etiquetado, trazabilidad, seguridad y condiciones de conservación. En Colombia, determinadas mercancías están sujetas a regulaciones específicas y controles de las autoridades competentes, como los alimentos (Resolución 2674 de 2013 y Resolución 5109 de 2005 del Ministerio de Salud y Protección Social, bajo vigilancia del INVIMA), los medicamentos (Resolución 1403 de 2007 y Decreto 2200 de 2005 sobre gestión y almacenamiento farmacéutico) y las mercancías peligrosas (Decreto 1079 de 2015 del Sector Transporte y la Norma Técnica Colombiana NTC 1692 sobre clasificación, etiquetado y rotulado).
 
     .bg-full-width.bg-fondo-14.px-5.py-4.mb-4
       .container
@@ -241,7 +241,7 @@
           .row.justify-content-start.align-items-center.bg-fondo-16.p-3.p-md-4.position-relative.h-100
             .col-lg-7.col-md-7.col-sm-8.col-12.z-2
               h4.mb-2 Lectura sugerida. Logística y distribución física internacional: clave en las operaciones de comercio exterior
-              p.mb-3 Se invita al aprendiz a profundizar en especificaciones de materiales y mercancías, tal como se muestra en el siguiente artículo (páginas 15-22). 
+              p.mb-3 Se invita al aprendiz a profundizar en las especificaciones de materiales y mercancías, tal como se muestra en el siguiente artículo (páginas 15-22). 
 
               a.boton.color-acento-botones(:href="'https://bibliotecadigital.ccb.org.co/server/api/core/bitstreams/e528749a-bd0c-49fa-9e29-5e690478af0d/content'" target="_blank")
                 span Ir al recurso
@@ -256,13 +256,12 @@
               figure
                 img(src="@/assets/curso/tema4/img11.png", data-aos="fade-right").mx-auto.w-md-75-img
             .col-lg-6.order-1.order-md-1.order-lg-2.p-4.p-lg-4
-              p(data-aos="fade-left").mb-4 Para complementar los conocimientos sobre la organización y preparación de pedidos, se invita a consultar el pódcast.
-              TarjetaAudio.color-acento-contenido.bg-color-white.mb-3(
+              p(data-aos="fade-left").mb-4 Para complementar los conocimientos sobre la organización y preparación de pedidos, se invita a consultar el pódcast «Organización y preparación eficiente de pedidos», que permite reforzar los conceptos abordados y su aplicación en los procesos logísticos.
+              TarjetaAudio.color-acento-contenido.bg-color-white.mb-0(
                 texto="Organización y preparación eficiente de pedidos"
                 tiempo
                 :audio="require_src('@/assets/curso/podcast/podcast1.mp3')"
               )
-              p.mb-0 Que permite reforzar los conceptos abordados y su aplicación en los procesos logísticos.
 
 </template>
 

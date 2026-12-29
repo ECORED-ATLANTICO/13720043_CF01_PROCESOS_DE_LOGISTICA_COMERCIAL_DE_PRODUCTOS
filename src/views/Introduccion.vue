@@ -30,7 +30,7 @@
       .row.justify-content-center.align-items-center
         .col-lg-12.col-md-12
           .row.align-items-center.bg-fondo-02.p-4
-            p.mb-0 El componente se desarrollará de manera progresiva, iniciando con los fundamentos de la preparación de pedidos y la organización logística, continuando con la documentación, las especificaciones de materiales y mercancías, la normativa aplicable, las herramientas tecnológicas y la gestión de pedidos, para finalizar con el análisis de los indicadores y el control del proceso de preparación y despacho de mercancías.
+            p.mb-0 El componente se desarrollará de manera progresiva, iniciando con los fundamentos de la preparación de pedidos y la organización logística, continuando con la documentación, las especificaciones de materiales y mercancías, la normativa aplicable y las herramientas tecnológicas, para finalizar con la gestión de pedidos, los métodos de verificación y las rutas de reparto.
 
     
 

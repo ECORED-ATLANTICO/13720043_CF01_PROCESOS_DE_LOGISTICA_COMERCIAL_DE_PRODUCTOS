@@ -361,9 +361,9 @@ export default {
         'Documento que acompaña la entrega de mercancías y registra la relación de productos despachados al cliente o destinatario.',
     },
     {
-      termino: 'Rutas de alistamiento',
+      termino: 'Rutas de reparto',
       significado:
-        'Recorridos establecidos dentro del almacén para optimizar la recolección de mercancías durante la preparación de pedidos.',
+        'Recorridos planificados para distribuir mercancías desde un centro de despacho hasta los puntos de entrega, optimizando los desplazamientos y el cumplimiento de los tiempos establecidos.',
     },
     {
       termino: 'Sistema de reconocimiento de voz',
@@ -387,7 +387,7 @@ export default {
     },
     {
       referencia:
-        'Chopra, S., & Meindl, P. (2008). Administración de la cadena de suministro: estrategia, planeación y operación (3.ª ed.). Pearson Educación.',
+        'Chopra, S., & Meindl, P. (2013). Administración de la cadena de suministro: estrategia, planeación y operación (5.ª ed.). Pearson Educación.',
       link: 'https://gc.scalahed.com/recursos/files/r161r/w24567w/Sunil_Chopral.pdf',
     },
     {
@@ -397,12 +397,12 @@ export default {
     {
       referencia:
         'Consejo Colombiano de Seguridad. (2022). Manual de buenas prácticas logísticas.',
-      link: 'https://ccs.org.co/',
+      link: '',
     },
     {
       referencia:
         'Servicio Nacional de Aprendizaje (SENA). (2024). Materiales de formación: Gestión logística y despacho de mercancías.',
-      link: 'https://www.sena.edu.co/',
+      link: 'https://biblioteca.sena.edu.co/',
     },
     {
       referencia:
@@ -418,12 +418,12 @@ export default {
           nombre: 'Claudia Johanna Gómez Pérez',
           cargo:
             'Profesional G06. Responsable Ecosistema Virtual de Recursos Educativos Digitales',
-          centro: 'Centro Agroturístico – Regional Santander',
+          centro: 'Centro Agroturístico - Regional Santander',
         },
         {
           nombre: 'Miguel De Jesús Paredes Maestre',
           cargo: 'Responsable de línea de producción',
-          centro: 'Centro de Comercio y Servicios – Regional Atlántico',
+          centro: 'Centro de Comercio y Servicios - Regional Atlántico',
         },
       ],
     },
@@ -448,22 +448,22 @@ export default {
         {
           nombre: 'Carmen Alicia Martínez Torres',
           cargo: 'Diseñadora de contenidos digitales',
-          centro: 'Centro de Comercio y Servicios – Regional Atlántico',
+          centro: 'Centro de Comercio y Servicios - Regional Atlántico',
         },
         {
           nombre: 'Álvaro Guillermo Araújo Angarita',
           cargo: 'Desarrollador <em>full stack</em>',
-          centro: 'Centro de Comercio y Servicios – Regional Atlántico',
+          centro: 'Centro de Comercio y Servicios - Regional Atlántico',
         },
         {
           nombre: 'Alexander Rafael Acosta Bedoya',
           cargo: 'Animador y productor audiovisual',
-          centro: 'Centro de Comercio y Servicios – Regional Atlántico',
+          centro: 'Centro de Comercio y Servicios - Regional Atlántico',
         },
         {
           nombre: 'Nelson Iván Vera Briceño',
           cargo: 'Animador y productor audiovisual',
-          centro: 'Centro de Comercio y Servicios – Regional Atlántico',
+          centro: 'Centro de Comercio y Servicios - Regional Atlántico',
         },
       ],
     },
@@ -473,22 +473,22 @@ export default {
         {
           nombre: 'Luz Karime Amaya Cabra',
           cargo: 'Evaluadora de contenidos inclusivos y accesibles',
-          centro: 'Centro de Comercio y Servicios – Regional Atlántico',
+          centro: 'Centro de Comercio y Servicios - Regional Atlántico',
         },
         {
           nombre: 'Karine Isabel Ospino Fritz',
           cargo: 'Evaluadora de contenidos inclusivos y accesibles',
-          centro: 'Centro de Comercio y Servicios – Regional Atlántico',
+          centro: 'Centro de Comercio y Servicios - Regional Atlántico',
         },
         {
           nombre: 'Laura Daniela Burgos Rueda',
           cargo: 'Validadora y vinculadora de recursos educativos digitales',
-          centro: 'Centro de Comercio y Servicios – Regional Atlántico',
+          centro: 'Centro de Comercio y Servicios - Regional Atlántico',
         },
         {
           nombre: 'Luis Gabriel Urueta',
           cargo: 'Validador y vinculador de recursos educativos digitales',
-          centro: 'Centro de Comercio y Servicios – Regional Atlántico',
+          centro: 'Centro de Comercio y Servicios - Regional Atlántico',
         },
       ],
     },

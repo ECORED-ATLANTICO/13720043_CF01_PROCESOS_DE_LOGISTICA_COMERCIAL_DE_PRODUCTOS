@@ -267,13 +267,12 @@
               figure
                 img(src="@/assets/curso/tema4/img11.png", data-aos="fade-right").mx-auto.w-md-75-img
             .col-lg-6.order-1.order-md-1.order-lg-1.p-4.p-lg-4
-              p(data-aos="fade-left").mb-4 Para complementar los conocimientos sobre los procesos logísticos, se invita a consultar el pódcast
-              TarjetaAudio.color-acento-contenido.bg-color-white.mb-3(
+              p(data-aos="fade-left").mb-4 Para complementar los conocimientos sobre los procesos logísticos, se invita a consultar el pódcast «Control e innovación en el despacho de mercancías», que permite profundizar en la importancia del control operativo y la incorporación de tecnologías para mejorar la eficiencia y precisión en el despacho de productos.
+              TarjetaAudio.color-acento-contenido.bg-color-white.mb-0(
                 texto="Control e innovación en el despacho de mercancías"
                 tiempo
                 :audio="require_src('@/assets/curso/podcast/podcast2.mp3')"
               )
-              p.mb-0 Que permite profundizar en la importancia del control operativo y la incorporación de tecnologías para mejorar la eficiencia y precisión en el despacho de productos.
 
 </template>
 

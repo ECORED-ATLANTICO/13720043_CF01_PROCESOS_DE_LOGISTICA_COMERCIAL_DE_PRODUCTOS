@@ -236,7 +236,7 @@
           .row.justify-content-start.align-items-center.bg-fondo-15.p-3.p-md-4.position-relative.h-100
             .col-lg-7.col-md-7.col-sm-8.col-12.z-2
               h4.mb-2 Video sugerido. Estrategias en operaciones logísticas
-              p.mb-3 A continuación, lo invitamos a consultar el siguiente video para fortalecer los conocimientos relacionados con organización logística y contexto empresarial.
+              p.mb-3 A continuación, lo invitamos a consultar el siguiente video para fortalecer los conocimientos relacionados con la organización logística y el contexto empresarial.
 
               a.boton.color-acento-botones(:href="'https://youtu.be/zlfzD4XGyKU?si=yAa1RNJI0KaYXKts'" target="_blank")
                 span Ir al recurso
@@ -246,7 +246,7 @@
           .row.justify-content-start.align-items-center.bg-fondo-16.p-3.p-md-4.position-relative.h-100
             .col-lg-7.col-md-7.col-sm-8.col-12.z-2
               h4.mb-2 Lectura sugerida. Planificación estratégica logística
-              p.mb-3 Se invita al aprendiz a profundizar en lo relacionado con organización logística y contexto empresarial, a través del siguiente documento.
+              p.mb-3 Se invita al aprendiz a profundizar en lo relacionado con la organización logística y el contexto empresarial, a través del siguiente documento.
 
               a.boton.color-acento-botones(:href="'https://www.marcialpons.es/media/pdf/9791387764746.pdf'" target="_blank")
                 span Ir al recurso

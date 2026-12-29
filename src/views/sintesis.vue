@@ -20,13 +20,13 @@
             .col-lg-auto.order-1
               img.d-none.d-lg-flex(src="@/assets/curso/intro/img04.svg", style="max-width: 150px").mx-auto
             .col-lg.order-2
-              p.mb-0 Finalmente, profundiza en la gestión de pedidos mediante el estudio del ciclo del pedido, los métodos de preparación, la consolidación, la verificación y las rutas de alistamiento, integrando indicadores para el seguimiento y control del desempeño logístico, con el propósito de organizar eficientemente las operaciones de preparación y despacho de mercancías conforme a los procedimientos establecidos por la organización.
+              p.mb-0 Finalmente, profundiza en la gestión de pedidos mediante el estudio del ciclo del pedido, los métodos de preparación, la consolidación, la verificación y las rutas de reparto, con el propósito de organizar eficientemente las operaciones de preparación y despacho de mercancías conforme a los procedimientos establecidos por la organización.
         
 
     .row.justify-content-center
       .col-lg-12.mb-5.bgs.p-4.brad
         figure
-          img(src="@/assets/curso/sintesis.svg" alt="El componente formativo Preparación de pedidos y despacho de mercancías aborda los procesos logísticos de recibo, preparación y despacho, la organización empresarial, la documentación, las características de las mercancías y la normativa aplicable. Integra herramientas tecnológicas, métodos de preparación, consolidación, verificación y distribución de pedidos, así como indicadores de gestión para fortalecer la eficiencia operativa y el cumplimiento de los procedimientos organizacionales.")
+          img(src="@/assets/curso/sintesis.svg" alt="El componente formativo Preparación de pedidos y despacho de mercancías aborda los procesos logísticos de recibo, preparación y despacho, la organización empresarial, la documentación, las características de las mercancías y la normativa aplicable. Integra herramientas tecnológicas, métodos de preparación, consolidación, verificación y distribución de pedidos para fortalecer la eficiencia operativa y el cumplimiento de los procedimientos organizacionales.")
       .col-auto
         a.anexo.mb-5(:href="obtenerLink('/downloads/Sintesis.pdf')" target="_blank")
           .anexo__icono
